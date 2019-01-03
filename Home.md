@@ -8,7 +8,7 @@ Welcome to the Capstone-Sightline wiki!
 
 Hardware platform: [PixHawk 4](https://github.com/phamtaiece/Capstone-Sightline/blob/master/PIXHAWK%204.docx)
 
-Software: Qgroundcontrol
+Software: [Qgroundcontrol](https://docs.qgroundcontrol.com/en/)l
 
 Quadcopter: [DJI Flame Wheel F450](https://github.com/phamtaiece/Capstone-Sightline/blob/master/Quad_Copter/Quadcopter_Proposal_3.docx)
 
