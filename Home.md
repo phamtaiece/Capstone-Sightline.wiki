@@ -18,8 +18,8 @@ Meeting: Wednesday from 10: 00 - 11:00 AM (Roy and Jeremy are available as often
 
 Tasks are needed to be done first:
 
-Statement of Work might include: General statement about the project; block diagram level 0; project design specification; hardware and software requirement; the first level cost estimation.
+* Statement of Work might include: General statement about the project; block diagram level 0; project design specification; hardware and software requirement; the first level cost estimation.
 
-Gantt chart (task, timeline)
+* Gantt chart (task, timeline)
 
   
