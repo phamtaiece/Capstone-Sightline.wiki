@@ -11,11 +11,15 @@ Hardware platform: [PixHawk 4](https://github.com/phamtaiece/Capstone-Sightline/
 Software: [Qgroundcontrol](https://docs.qgroundcontrol.com/en/)
 
 Quadcopter: [DJI Flame Wheel F450](https://github.com/phamtaiece/Capstone-Sightline/blob/master/Quad_Copter/Quadcopter_Proposal_3.docx)
+
 Report: The weekly report will be uploaded to the Github and send a notified email with a hyperlink to both Jeremy and Roy (only one email per week).
 
 Meeting: Wednesday from 10: 00 - 11:00 AM (Roy and Jeremy are available as often as needed).
 
+Tasks are needed to be done first:
 
+Statement of Work might include: General statement about the project; block diagram level 0; project design specification; hardware and software requirement; the first level cost estimation.
 
+Gantt chart (task, timeline)
 
   
