@@ -7,7 +7,10 @@ Welcome to the Capstone-Sightline wiki!
 01/02/2019: Meeting with Jeremy and Roy. Here is some important note:                                
 
 Hardware platform: [PixHawk 4](https://github.com/phamtaiece/Capstone-Sightline/blob/master/PIXHAWK%204.docx)
+
 Software: Qgroundcontrol
+
 Quadcopter: [DJI Flame Wheel F450](https://github.com/phamtaiece/Capstone-Sightline/blob/master/Quad_Copter/Quadcopter_Proposal_3.docx)
+
 
   
