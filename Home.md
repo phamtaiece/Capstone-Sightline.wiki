@@ -4,13 +4,17 @@ Welcome to the Capstone-Sightline wiki!
 
 12/13/2018: Start Working on acquiring some basic information about quadcopter, Pixhawk, and software.
 
-01/02/2019: Meeting with Jeremy and Roy. Here is some important note:                                
+01/02/2019: Meeting with Jeremy and Roy. Here is some important notes:                                
 
 Hardware platform: [PixHawk 4](https://github.com/phamtaiece/Capstone-Sightline/blob/master/PIXHAWK%204.docx)
 
 Software: [Qgroundcontrol](https://docs.qgroundcontrol.com/en/)
 
 Quadcopter: [DJI Flame Wheel F450](https://github.com/phamtaiece/Capstone-Sightline/blob/master/Quad_Copter/Quadcopter_Proposal_3.docx)
+Report: The weekly report will be uploaded to the Github and send a notified email with a hyperlink to both Jeremy and Roy (only one email per week).
+ Meeting: Wednesday from 10: 00 - 11:00 AM (Roy and Jeremy are available as often as needed).
+
+
 
 
   
