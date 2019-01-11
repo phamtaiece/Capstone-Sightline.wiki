@@ -22,4 +22,12 @@ Tasks are needed to be done first:
 
 * Gantt chart (task, timeline)
 
+01/09/2019
+
+Here are some important notes:
+
+* The first draft of SOW will be ready by this Sunday 01/13/2019.
+* Learn about the Qgroundcontrol.
+* Create a tentative project schedule for Winter term. 
+* Discuss about team ground-rules 
   
