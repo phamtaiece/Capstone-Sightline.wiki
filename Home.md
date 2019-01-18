@@ -30,4 +30,12 @@ Here are some important notes:
 * Learn about the Qgroundcontrol.
 * Create a tentative project schedule for Winter term. 
 * Discuss about team ground-rules 
+
+01/18/2019
+
+[Update Statement of Work](https://github.com/phamtaiece/Capstone-Sightline/blob/master/General%20Documents/SIGHTLINE_SOW.docx)
+
+[Update Project Timelines](https://github.com/phamtaiece/Capstone-Sightline/tree/master/Project%20Timelines)
+
+
   
