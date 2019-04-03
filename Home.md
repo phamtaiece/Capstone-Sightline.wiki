@@ -37,5 +37,9 @@ Here are some important notes:
 
 [Update Project Timelines](https://github.com/phamtaiece/Capstone-Sightline/tree/master/Project%20Timelines)
 
+04/03/2019
+we have the 5th revision of our hardware done. we expect to have the physical board soon after making some adjustments. 
+We decided to change from Qgroundcontrol to Mission Planner since we encountered a lot of difficulties on Qgroundcontrol platform.
+Instead of doing some physical test, we decided to use simulation on Mission Planner which is expected to give us some ideas about what supposed to be done before having a physical test for quadcopter.      
 
   
