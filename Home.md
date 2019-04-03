@@ -37,7 +37,8 @@ Here are some important notes:
 
 [Update Project Timelines](https://github.com/phamtaiece/Capstone-Sightline/tree/master/Project%20Timelines)
 
-04/03/2019
+04/03/2019 - Spring term begins
+
 we have the 5th revision of our hardware done. we expect to have the physical board soon after making some adjustments. 
 
 We decided to change from Qgroundcontrol to Mission Planner since we encountered a lot of difficulties on Qgroundcontrol platform.
